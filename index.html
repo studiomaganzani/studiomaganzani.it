@@ -1,0 +1,1115 @@
+<!doctype html>
+<html lang="it">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+<meta name="color-scheme" content="light" />
+<meta name="description" content="Progettazione impianti elettrici civili e industriali, fotovoltaico e cabine MT/BT a Mantova, Reggio Emilia e Modena. Per. Ind. Matteo Maganzani, Albo n° 1005." />
+<link rel="canonical" href="https://www.studiomaganzani.it/" />
+<meta property="og:type" content="website" />
+<meta property="og:locale" content="it_IT" />
+<meta property="og:site_name" content="Studio Maganzani" />
+<meta property="og:title" content="Progettazione impianti elettrici a Mantova | Studio Maganzani" />
+<meta property="og:description" content="Progettazione impianti elettrici civili e industriali, fotovoltaico e cabine MT/BT a Mantova, Reggio Emilia e Modena. Per. Ind. Matteo Maganzani, Albo n° 1005." />
+<meta property="og:url" content="https://www.studiomaganzani.it/" />
+<meta property="og:image" content="https://www.studiomaganzani.it/assets/hero-matteo.jpg" />
+<meta property="og:image:alt" content="Matteo Maganzani in uno studio luminoso, con tablet e disegni tecnici arrotolati, accanto a un quadro elettrico" />
+<link rel="icon" type="image/jpeg" sizes="480x480" href="/assets/logo.jpg" /><link rel="apple-touch-icon" href="/assets/logo.jpg" />
+<title>Progettazione impianti elettrici a Mantova | Studio Maganzani</title>
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Libre+Franklin:wght@400;500;600;700;800&family=IBM+Plex+Mono:wght@400;500;600&display=swap" rel="stylesheet" />
+<style>
+  button, [role="button"], select, summary, input:not([type="checkbox"], [type="radio"]) { min-height: 2rem; }
+  body { padding-bottom: max(env(safe-area-inset-bottom, 0px), var(--bottom-padding, 0px)); }
+  * { box-sizing: border-box; }
+  :root{
+    --ink:#0e212f; --navy:#0b1c2a; --navy2:#12293d; --body:#3c4e59; --muted:#576a75;
+    --line:#cfdbe3; --alt:#f4f6f8; --bg:#f4f6f8; --accent:#0f5675; --amber:#d98a2b; --amber-dark:#8f520d;
+    --radius:14px; --header-h:68px;
+  }
+  html{ scroll-behavior:smooth; }
+  body{
+    margin:0; color:var(--body);
+    background:
+      linear-gradient(rgba(20,96,126,.032) 1px, transparent 1px),
+      linear-gradient(90deg, rgba(20,96,126,.032) 1px, transparent 1px),
+      var(--bg);
+    background-size:72px 72px, 72px 72px, auto;
+    font-family:"Libre Franklin",-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;
+    font-size:17px; line-height:1.68; -webkit-font-smoothing:antialiased;
+  }
+  h1,h2,h3{ color:var(--ink); line-height:1.15; margin:0; letter-spacing:-.01em; }
+  img{ max-width:100%; display:block; }
+  a{ color:var(--accent); }
+  section[id], .servizio[id]{ scroll-margin-top:calc(var(--header-h) + 14px); }
+  .wrap{ max-width:1160px; margin:0 auto; padding:0 clamp(18px,4vw,36px); }
+  .mono{ font-family:"IBM Plex Mono",ui-monospace,monospace; }
+  .eyebrow{
+    font-size:15px; font-weight:700; letter-spacing:.01em; color:var(--amber-dark);
+    display:flex; align-items:center; gap:10px; margin:0 0 12px;
+  }
+  .eyebrow::before{ content:""; width:26px; height:2px; background:var(--amber); flex:none; }
+  .sec-head{ max-width:760px; margin-bottom:38px; }
+  .sec-head h2{ font-size:clamp(28px,4vw,40px); font-weight:800; }
+  .sec-head p{ margin:14px 0 0; font-size:17.5px; }
+  .btn{
+    display:inline-flex; align-items:center; gap:9px; text-decoration:none; cursor:pointer;
+    font-weight:700; font-size:15.5px; padding:13px 24px; border-radius:10px; min-height:50px;
+    border:1.5px solid transparent; transition:background .18s ease,border-color .18s ease,color .18s ease;
+  }
+  .btn svg{ width:17px; height:17px; flex:none; }
+  .btn-amber{ background:var(--amber); color:#1c1206; }
+  .btn-amber:hover{ background:#e79a3d; }
+  .btn-ghost{ border-color:#b9c9d4; color:var(--ink); background:#fff; }
+  .btn-ghost:hover{ border-color:var(--accent); background:#fff; }
+  .btn-navy{ background:var(--navy); color:#fff; }
+  .btn-navy:hover{ background:var(--navy2); }
+  a:focus-visible, button:focus-visible{ outline:3px solid var(--amber); outline-offset:2px; }
+
+  /* ===== Header ===== */
+  header.top{
+    position:sticky; top:0; z-index:60; background:rgba(244,246,248,.95);
+    backdrop-filter:blur(10px); -webkit-backdrop-filter:blur(10px);
+    border-bottom:1px solid var(--line);
+  }
+  .top-in{ display:flex; align-items:center; gap:26px; min-height:var(--header-h); }
+  .brand{ text-decoration:none; line-height:1.15; flex:none; padding:6px 0; display:flex; align-items:center; gap:13px; }
+  .brand img{ width:52px; height:52px; border-radius:50%; flex:none; object-fit:cover; background:#fff; }
+  .brand b{ display:block; color:var(--ink); font-size:19px; font-weight:800; letter-spacing:.01em; }
+  .brand b span{ color:var(--amber-dark); }
+  .brand small{ display:block; color:var(--muted); font-size:12px; font-weight:600; letter-spacing:.04em; }
+  nav.main{ display:flex; align-items:center; gap:4px; margin-left:auto; }
+  nav.main a{
+    color:var(--ink); text-decoration:none; font-size:15px; font-weight:600;
+    padding:10px 13px; border-radius:8px; min-height:44px; display:inline-flex; align-items:center;
+  }
+  nav.main a:hover{ background:#fff; }
+  nav.main a.active{ color:var(--amber-dark); box-shadow:inset 0 -2px 0 var(--amber); border-radius:8px 8px 0 0; }
+  nav.main a.cta{ background:var(--navy); color:#fff; padding:10px 18px; margin-left:10px; border-radius:9px; }
+  nav.main a.cta:hover{ background:var(--navy2); }
+  nav.main a.cta.active{ box-shadow:none; color:#fff; }
+  .burger{
+    display:none; margin-left:auto; background:none; border:1px solid var(--line); border-radius:9px;
+    width:46px; height:44px; cursor:pointer; align-items:center; justify-content:center; color:var(--ink);
+  }
+  .burger svg{ width:22px; height:22px; }
+
+  /* ===== Hero ===== */
+  .hero{ color:var(--body); }
+  .hero-in{
+    display:grid; grid-template-columns:1.08fr .92fr; gap:clamp(30px,5vw,64px);
+    align-items:center; padding:clamp(44px,7vw,84px) 0 clamp(40px,6vw,68px);
+  }
+  .hero h1{ color:var(--ink); font-size:clamp(34px,5.2vw,56px); font-weight:800; letter-spacing:-.02em; }
+  .hero h1 .hl{ color:var(--amber-dark); }
+  .hero .lead{ font-size:clamp(17px,2vw,19.5px); line-height:1.6; margin:22px 0 0; max-width:560px; }
+  .hero .lead strong{ color:var(--ink); font-weight:700; }
+  .hero-ctas{ display:flex; flex-wrap:wrap; gap:14px; margin-top:32px; }
+  .collab{
+    margin-top:30px; padding-top:20px; border-top:1px solid var(--line);
+    display:flex; align-items:center; gap:12px; flex-wrap:wrap;
+  }
+  .collab .dot{ width:8px; height:8px; border-radius:50%; background:var(--amber); flex:none; }
+  .collab p{ margin:0; font-size:15px; color:var(--body); }
+  .collab p b{ color:var(--ink); }
+  .collab .en{ font-family:"IBM Plex Mono",monospace; font-size:13px; letter-spacing:.02em; color:var(--muted); }
+  .hero-ph{ position:relative; }
+  .hero-ph img{
+    width:100%; height:100%; min-height:340px; max-height:520px; object-fit:cover; object-position:center 24%;
+    border-radius:var(--radius); border:1px solid var(--line); box-shadow:0 18px 44px rgba(16,34,47,.14);
+  }
+  .hero-chip{
+    position:absolute; left:16px; bottom:16px; right:16px;
+    background:rgba(9,24,37,.88); border:1px solid rgba(255,255,255,.16);
+    border-radius:11px; padding:14px 18px; color:#dbe6ee; font-size:14.5px; line-height:1.5;
+  }
+  .hero-chip b{ color:#fff; display:block; font-size:15.5px; }
+  .stats{ border-top:1px solid var(--line); }
+  .stats-in{ display:grid; grid-template-columns:repeat(4,1fr); }
+  .stat{ padding:24px 22px 26px 0; }
+  .stat + .stat{ border-left:1px solid var(--line); padding-left:22px; }
+  .stat b{ display:block; color:var(--ink); font-size:clamp(26px,3.4vw,36px); font-weight:800; line-height:1.1; }
+  .stat b i{ font-style:normal; color:var(--amber-dark); }
+  .stat span{ font-size:13.5px; color:var(--muted); font-weight:600; letter-spacing:.02em; }
+
+  /* ===== Sections ===== */
+  .section{ padding:clamp(56px,8vw,92px) 0; }
+  .section.alt{ background:transparent; }
+
+  /* Ambiti */
+  .ambiti-grid{ display:grid; grid-template-columns:repeat(3,1fr); gap:18px; }
+  .ambito{
+    background:#fff; border:1px solid var(--line); border-radius:var(--radius);
+    padding:26px 26px 22px; text-decoration:none; color:var(--body);
+    display:flex; flex-direction:column; transition:border-color .18s ease, box-shadow .18s ease;
+  }
+  .ambito:hover{ border-color:#b9c9d4; box-shadow:0 10px 28px rgba(16,34,47,.09); }
+  .ambito .num{ font-family:"IBM Plex Mono",monospace; font-size:13px; font-weight:600; color:var(--amber-dark); letter-spacing:.1em; }
+  .ambito h3{ font-size:20px; font-weight:750; margin:12px 0 8px; }
+  .ambito p{ margin:0; font-size:16px; flex:1; }
+  .ambito .go{ margin-top:18px; font-weight:700; font-size:14.5px; color:var(--accent); display:inline-flex; gap:7px; align-items:center; }
+  .ambito.wide{ grid-column:span 2; }
+
+  /* Metodo */
+  .metodo-grid{ display:grid; grid-template-columns:.95fr 1.05fr; gap:clamp(34px,5vw,72px); align-items:start; }
+  .metodo-quote h2{ font-size:clamp(28px,4vw,40px); font-weight:800; }
+  .metodo-quote blockquote{
+    margin:24px 0 0; padding:0 0 0 22px; border-left:3px solid var(--amber);
+    font-size:18px; line-height:1.65; color:var(--ink);
+  }
+  @media (min-width:921px){ .metodo-quote{ position:sticky; top:calc(var(--header-h) + 28px); } }
+  .steps{ list-style:none; margin:0; padding:0; }
+  .steps li{
+    display:grid; grid-template-columns:64px 1fr; gap:18px; padding:22px 0;
+    border-bottom:1px solid var(--line);
+  }
+  .steps li:first-child{ padding-top:4px; }
+  .steps li:last-child{ border-bottom:0; padding-bottom:0; }
+  .steps .n{
+    font-family:"IBM Plex Mono",monospace; font-weight:600; font-size:15px; color:var(--amber-dark);
+    border:1.5px solid #eccfa5; background:#fdf6ec; border-radius:50%;
+    width:48px; height:48px; display:flex; align-items:center; justify-content:center;
+  }
+  .steps h3{ font-size:19px; font-weight:750; margin-bottom:5px; }
+  .steps p{ margin:0; font-size:15.5px; }
+
+  /* Chi sono */
+  .chi-grid{ display:grid; grid-template-columns:.9fr 1.1fr; gap:clamp(34px,5vw,72px); align-items:start; }
+  .chi-side .timeline{ margin-top:0; }
+  .chi-side h3{ font-size:15px; font-weight:700; color:var(--amber-dark); margin:0 0 6px; }
+  .chi-ph{ margin:0 0 34px; }
+  .chi-ph img{ width:100%; aspect-ratio:4/3; object-fit:cover; border-radius:var(--radius); border:1px solid var(--line); box-shadow:0 18px 44px rgba(16,34,47,.12); }
+  .chi-ph figcaption{ font-size:14px; color:var(--muted); margin-top:10px; }
+  .timeline{ margin-top:30px; border-top:1px solid var(--line); }
+  .timeline div{
+    display:grid; grid-template-columns:86px 1fr; gap:16px; padding:14px 0;
+    border-bottom:1px solid var(--line); font-size:15px; align-items:baseline;
+  }
+  .timeline b{ font-family:"IBM Plex Mono",monospace; color:var(--amber-dark); font-size:14.5px; }
+  .chi-txt h2{ font-size:clamp(28px,4vw,40px); font-weight:800; }
+  .chi-txt .role{ font-size:18px; color:var(--accent); font-weight:700; margin:10px 0 20px; }
+  .chi-txt p{ margin:0 0 16px; }
+  .chi-txt p strong{ color:var(--ink); }
+  .creds{ display:grid; grid-template-columns:1fr 1fr; gap:14px; margin-top:26px; }
+  .cred{ border:1px solid var(--line); border-radius:11px; padding:16px 18px; background:#fff; }
+  .cred small{ display:block; font-family:"IBM Plex Mono",monospace; font-size:11.5px; letter-spacing:.12em; text-transform:uppercase; color:var(--muted); margin-bottom:5px; }
+  .cred b{ color:var(--ink); font-size:15.5px; line-height:1.45; display:block; }
+  .collab-attive{ margin-top:46px; }
+  .collab-attive h3{ margin-bottom:8px; }
+  .collab-attive .cred p{ margin:8px 0 0; font-size:15px; line-height:1.55; color:var(--body); }
+
+  /* Servizi dettaglio */
+  .servizi-list{ counter-reset:serv; border-top:1px solid var(--line); }
+  .servizio{
+    counter-increment:serv;
+    display:grid; grid-template-columns:.92fr 1.08fr; gap:clamp(28px,4.5vw,60px);
+    padding:clamp(34px,5vw,54px) 0; border-bottom:1px solid var(--line); align-items:center;
+  }
+  .servizio .ph img{ width:100%; aspect-ratio:4/3; object-fit:cover; border-radius:var(--radius); filter:saturate(.94) contrast(1.02); }
+  .servizio.rev .ph{ order:2; }
+  .servizio .ph button{
+    border:0; padding:0; margin:0; background:none; cursor:zoom-in; display:block; width:100%; min-height:0;
+  }
+  .servizio.prove .ph img{ aspect-ratio:4/4.4; }
+  .servizio.illuminotecnica .ph img{ aspect-ratio:1/1; }
+  .servizio.cabina .ph img{ aspect-ratio:4/3; object-position:center; }
+  .ph-credit{ font-size:11.5px; color:var(--muted); margin:8px 2px 0; }
+  .ph-credit a{ color:inherit; }
+  .servizio.prove .ph img{ object-position:center 52%; }
+  .servizio h2{ font-size:clamp(23px,3vw,30px); font-weight:800; margin-bottom:14px; }
+  .servizio h2::before{
+    content:"0" counter(serv); display:block; font-family:"IBM Plex Mono",monospace;
+    font-size:13px; font-weight:600; letter-spacing:.12em; color:var(--amber-dark); margin-bottom:10px;
+  }
+  .servizio p{ margin:0 0 14px; max-width:62ch; }
+  .servizio p strong{ color:var(--ink); }
+  .servizio ul{ margin:0; padding:0; list-style:none; }
+  .servizio li{ position:relative; padding-left:26px; margin-bottom:10px; font-size:16px; max-width:60ch; }
+  .servizio li::before{
+    content:""; position:absolute; left:2px; top:.62em; width:12px; height:2px; background:var(--amber);
+  }
+  .servizio li strong{ color:var(--ink); }
+
+  /* Province */
+  .province-grid{ display:grid; grid-template-columns:repeat(3,1fr); gap:18px; }
+  .provincia{
+    background:#fff; border:1px solid var(--line); border-radius:var(--radius); padding:30px 28px 28px;
+    display:flex; flex-direction:column;
+  }
+  .provincia .sigla{
+    font-family:"IBM Plex Mono",monospace; font-weight:600; font-size:14px; letter-spacing:.1em;
+    color:#fff; background:var(--accent); border-radius:8px; padding:6px 12px; display:inline-block; align-self:flex-start;
+  }
+  .provincia h3{ font-size:27px; font-weight:800; margin:18px 0 8px; }
+  .provincia .count{ font-size:16px; color:var(--body); margin:0; flex:1; }
+  .provincia .servizi-line{
+    margin-top:22px; padding-top:16px; border-top:1px solid var(--line);
+    font-family:"IBM Plex Mono",monospace; font-size:12.5px; letter-spacing:.04em; color:var(--muted);
+  }
+  .province-secondary{
+    margin:20px auto 0; max-width:860px; text-align:center;
+    font-size:14.5px; line-height:1.6; color:var(--muted);
+  }
+  .province-secondary b{ color:var(--body); font-weight:600; }
+  .province-note{ margin-top:22px; font-size:15px; color:var(--muted); }
+  .province-secondary + .province-note{ margin:10px auto 0; max-width:860px; text-align:center; }
+
+  /* Progetti */
+  .filters{ display:flex; flex-wrap:wrap; gap:10px; align-items:center; margin-bottom:8px; }
+  .filters button{
+    font:inherit; font-size:14.5px; font-weight:700; cursor:pointer; min-height:44px;
+    padding:9px 18px; border-radius:999px; border:1.5px solid var(--line);
+    background:#fff; color:var(--ink); transition:all .15s ease;
+  }
+  .filters button:hover{ border-color:#b9c9d4; }
+  .filters button[aria-pressed="true"]{ background:var(--navy); border-color:var(--navy); color:#fff; }
+  .filters .shown{ margin-left:auto; font-size:14px; color:var(--muted); font-weight:600; }
+  .progetto{ padding:30px 0 6px; border-bottom:1px solid var(--line); }
+  .progetto:last-of-type{ border-bottom:0; }
+  .progetto[hidden]{ display:none; }
+  .progetto h3{ font-size:19px; font-weight:750; margin-bottom:8px; display:flex; align-items:center; gap:12px; flex-wrap:wrap; }
+  .progetto-desc{ margin:0 0 16px; font-size:15.5px; color:var(--muted); max-width:820px; }
+  .progetto h3 .tag{
+    font-family:"IBM Plex Mono",monospace; font-size:11.5px; font-weight:600; letter-spacing:.1em;
+    color:var(--accent); border:1.5px solid #c3d6e0; border-radius:999px; padding:3px 11px;
+  }
+  .gallery{ display:grid; grid-template-columns:repeat(4,1fr); gap:12px; }
+  .gallery.cols-2{ grid-template-columns:repeat(2,1fr); }
+  .gallery.cols-3{ grid-template-columns:repeat(3,1fr); }
+  .gallery button{
+    border:0; padding:0; cursor:pointer; background:#e7edf1; border-radius:10px; overflow:hidden;
+    aspect-ratio:4/5; min-height:0;
+  }
+  .gallery.cols-2 button{ aspect-ratio:8/5; }
+  .gallery.cols-3 button{ aspect-ratio:4/3; }
+  .gallery img{ width:100%; height:100%; object-fit:cover; transition:transform .25s ease; }
+  .gallery button:hover img{ transform:scale(1.04); }
+
+  /* Contatti */
+  .contatti{ color:var(--body); border-top:1px solid var(--line); }
+  .contatti h2{ color:var(--ink); font-size:clamp(30px,4.6vw,46px); font-weight:800; max-width:640px; }
+  .contatti .sub{ margin:18px 0 0; font-size:17.5px; max-width:600px; }
+  .contatti .sub strong{ color:var(--ink); }
+  .mail-row{ display:flex; flex-wrap:wrap; gap:16px; align-items:center; margin-top:34px; }
+  .mail-big{
+    color:var(--ink); text-decoration:none; font-weight:800; letter-spacing:-.01em;
+    font-size:clamp(19px,3.4vw,30px); padding:8px 0; word-break:break-all;
+    border-bottom:2px solid var(--amber);
+  }
+  .mail-big:hover{ color:var(--amber-dark); }
+  .contatti .includi{ margin:22px 0 0; font-size:16px; max-width:640px; }
+  .contatti .includi strong{ color:var(--ink); }
+  .dati{
+    display:grid; grid-template-columns:repeat(4,1fr); gap:22px; margin-top:52px;
+    padding-top:34px; border-top:1px solid var(--line);
+  }
+  .dati small{ display:block; font-family:"IBM Plex Mono",monospace; font-size:11.5px; letter-spacing:.12em; text-transform:uppercase; color:var(--muted); margin-bottom:7px; }
+  .dati b{ color:var(--ink); font-size:15.5px; line-height:1.5; display:block; font-weight:650; }
+  .dati .zone-secondarie{ display:block; margin-top:6px; font-size:13px; line-height:1.55; color:var(--muted); font-weight:500; }
+
+
+  .btn-wa{ background:#25d366; color:#07351a; }
+  .btn-wa:hover{ background:#1eb85a; }
+  .btn-linkedin{ background:#0a66c2; color:#fff; }
+  .btn-linkedin:hover{ background:#0958a6; }
+  .btn-instagram{ background:linear-gradient(45deg,#f09433,#e6683c,#dc2743,#cc2366,#bc1888); color:#fff; }
+  .btn-instagram:hover{ filter:brightness(1.08); }
+  .wa-float{ position:fixed; right:18px; bottom:18px; z-index:60; width:54px; height:54px; border-radius:50%; background:#25d366; color:#fff; display:flex; align-items:center; justify-content:center; box-shadow:0 6px 20px rgba(0,0,0,.25); text-decoration:none; }
+  .wa-float:hover{ background:#1eb85a; }
+  .wa-float svg{ width:28px; height:28px; }
+
+  /* Footer */
+  footer{ background:transparent; border-top:1px solid var(--line); color:var(--muted); font-size:14.5px; }
+  .foot{
+    display:flex; flex-wrap:wrap; gap:18px 44px; align-items:center; justify-content:space-between;
+    padding-top:30px; padding-bottom:34px;
+  }
+  .foot b{ color:var(--ink); font-size:16px; }
+  .foot .foot-brand{ display:flex; gap:14px; align-items:center; }
+  .foot .foot-brand img{ width:56px; height:56px; border-radius:50%; flex:none; object-fit:cover; background:#fff; }
+  .foot nav{ display:flex; flex-wrap:wrap; gap:4px 22px; }
+  .foot a{ color:var(--ink); text-decoration:none; padding:8px 0; display:inline-block; font-weight:600; }
+  .foot a:hover{ color:var(--amber-dark); }
+  .foot .en{ font-family:"IBM Plex Mono",monospace; font-size:12.5px; }
+
+  /* Lightbox */
+  .lightbox{
+    position:fixed; inset:0; background:rgba(6,14,21,.98); z-index:90; display:none;
+    flex-direction:column; align-items:center; justify-content:center; padding:18px;
+  }
+  .lightbox.open{ display:flex; }
+  .lightbox img{ max-width:min(100%,1020px); max-height:76vh; object-fit:contain; border-radius:8px; }
+  .lb-cap{ color:#eef3f6; margin-top:16px; text-align:center; font-size:16px; font-weight:600; }
+  .lb-cap .count{ color:#8fa8ba; font-size:14px; margin-left:10px; font-family:"IBM Plex Mono",monospace; }
+  .lb-btn{
+    position:absolute; top:50%; transform:translateY(-50%); background:rgba(255,255,255,.12);
+    color:#fff; border:0; width:48px; height:56px; font-size:26px; cursor:pointer; border-radius:8px;
+  }
+  .lb-btn:hover{ background:rgba(255,255,255,.25); }
+  .lb-prev{ left:12px; } .lb-next{ right:12px; }
+  .lb-close{
+    position:absolute; top:14px; right:14px; background:rgba(255,255,255,.12); color:#fff;
+    border:0; width:46px; height:46px; font-size:22px; cursor:pointer; border-radius:8px;
+  }
+
+  @media (max-width:920px){
+    .hero-in{ grid-template-columns:1fr; }
+    .hero-ph img{ min-height:260px; max-height:400px; }
+    .ambiti-grid{ grid-template-columns:1fr 1fr; }
+    .ambito.wide{ grid-column:span 2; }
+    .metodo-grid, .chi-grid{ grid-template-columns:1fr; }
+    .chi-side{ display:contents; }
+    .chi-ph{ order:1; margin-bottom:0; }
+    .chi-txt{ order:2; }
+    .chi-side h3{ order:3; margin-bottom:-14px; }
+    .chi-side .timeline{ order:4; }
+    .province-grid{ grid-template-columns:1fr; }
+    .dati{ grid-template-columns:1fr 1fr; }
+    .stats-in{ grid-template-columns:1fr 1fr; }
+    .stat{ padding:20px 16px 22px 0; }
+    .stat:nth-child(3){ border-left:0; padding-left:0; }
+    .stat:nth-child(even){ border-left:1px solid var(--line); padding-left:18px; }
+  }
+  @media (max-width:760px){
+    :root{ --header-h:62px; }
+    .brand{ gap:10px; }
+    .brand img{ width:44px; height:44px; }
+    .brand b{ font-size:16.5px; }
+    .brand small{ font-size:11px; }
+    .burger{ display:inline-flex; }
+    nav.main{
+      display:none; position:absolute; top:100%; left:0; right:0; margin:0;
+      flex-direction:column; align-items:stretch; gap:2px;
+      background:var(--bg); border-bottom:1px solid var(--line); padding:12px 18px 18px;
+      box-shadow:0 18px 34px rgba(16,34,47,.14);
+    }
+    nav.main.open{ display:flex; }
+    nav.main a{ padding:13px 14px; font-size:16px; }
+    nav.main a.active{ box-shadow:inset 3px 0 0 var(--amber); border-radius:8px; }
+    nav.main a.cta{ margin:10px 0 0; justify-content:center; padding:14px; }
+    header.top{ position:sticky; }
+    .top-in{ position:relative; }
+    .servizio{ grid-template-columns:1fr; }
+    .servizio.rev .ph{ order:0; }
+    .gallery{ grid-template-columns:repeat(2,1fr); }
+    .gallery.cols-3{ grid-template-columns:repeat(2,1fr); }
+    .gallery.cols-3 button{ aspect-ratio:4/5; }
+    .filters .shown{ margin-left:0; width:100%; }
+    .lb-btn{ width:42px; height:50px; }
+  }
+  @media (max-width:540px){
+    .ambiti-grid{ grid-template-columns:1fr; }
+    .ambito.wide{ grid-column:span 1; }
+    .creds{ grid-template-columns:1fr; }
+    .hero-ctas .btn{ flex:1; justify-content:center; }
+  }
+  @media (prefers-reduced-motion:reduce){
+    html{ scroll-behavior:auto; }
+    .gallery img, .btn, .ambito{ transition:none; }
+  }
+</style>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"ProfessionalService","@id":"https://www.studiomaganzani.it/#studio","name":"Studio Maganzani","alternateName":"Per. Ind. Maganzani Matteo — Consulenza & Progettazioni","url":"https://www.studiomaganzani.it/","email":"matteo.maganzani@libero.it","telephone":"+39 345 0698914","vatID":"IT02746430202","founder":{"@type":"Person","name":"Matteo Maganzani","jobTitle":"Perito elettrotecnico"},"areaServed":[{"@type":"AdministrativeArea","name":"Provincia di Mantova"},{"@type":"AdministrativeArea","name":"Provincia di Reggio Emilia"},{"@type":"AdministrativeArea","name":"Provincia di Modena"}],"knowsAbout":["Progettazione impianti elettrici","Impianti elettrici civili e industriali","Impianti fotovoltaici","Illuminotecnica","Rivelazione incendio","Cabine MT/BT","Prove strumentali"]}</script>
+</head>
+<body>
+
+<header class="top">
+  <div class="wrap top-in">
+    <a class="brand" href="#home" data-nav="home">
+      <img src="assets/logo.jpg" alt="" />
+      <span>
+        <b>Per. Ind. Maganzani Matteo</b>
+        <small>Consulenza &amp; Progettazioni</small>
+      </span>
+    </a>
+    <button class="burger" id="burger" aria-label="Apri il menu" aria-expanded="false" aria-controls="mainNav">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="18" x2="21" y2="18"/></svg>
+    </button>
+    <nav class="main" id="mainNav" aria-label="Navigazione principale">
+      <a href="#home" data-nav="home">Home</a>
+      <a href="#chi-sono" data-nav="chi-sono">Chi Sono</a>
+      <a href="#servizi" data-nav="servizi">Servizi</a>
+      <a href="#progetti" data-nav="progetti">Progetti</a>
+      <a href="#contatti" data-nav="contatti">Contatti</a>
+      <a class="cta" href="mailto:matteo.maganzani@libero.it?subject=Richiesta%20di%20contatto%20%E2%80%94%20Per.%20Ind.%20Maganzani%20Matteo">Contattami</a>
+    </nav>
+  </div>
+</header>
+
+<!-- ================= HERO / HOME ================= -->
+<section class="hero" id="home" aria-label="Presentazione">
+  <div class="wrap">
+    <div class="hero-in">
+      <div>
+        <p class="eyebrow">Perito elettrotecnico &middot; Mantova, Reggio Emilia, Modena</p>
+        <h1>Dalla carta al cantiere: <span class="hl">impianti elettrici su misura per te.</span></h1>
+        <p class="lead">Sono <strong>Matteo Maganzani</strong>, perito elettrotecnico. Da oltre dieci anni progetto impianti elettrici per <strong>abitazioni, aziende ed enti pubblici</strong>: impianti civili e industriali, fotovoltaico, domotica, illuminazione e cabine di media tensione.</p>
+        <p class="lead">Ti seguo dall'inizio alla fine: sopralluogo, progetto, presenza in cantiere con l'impresa e <strong>verifiche strumentali</strong> a lavoro finito. Un unico referente, senza passaggi di mano.</p>
+        <div class="hero-ctas">
+          <a class="btn btn-amber" href="mailto:matteo.maganzani@libero.it?subject=Richiesta%20di%20contatto%20%E2%80%94%20Per.%20Ind.%20Maganzani%20Matteo">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2.5" y="5" width="19" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg>
+            Scrivimi per un progetto
+          </a>
+          <a class="btn btn-ghost" href="#servizi" data-nav="servizi">Vedi cosa progetto
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M12 4v16m0 0 6-6m-6 6-6-6"/></svg>
+          </a>
+        </div>
+        <div class="collab">
+          <span class="dot" aria-hidden="true"></span>
+          <p><b>Libero professionista</b> &middot; sopralluoghi e incontri solo su appuntamento, presso il cliente o online</p>
+        </div>
+      </div>
+      <div class="hero-ph">
+        <img src="assets/hero-matteo.jpg" alt="Matteo Maganzani in uno studio luminoso, con tablet e disegni tecnici arrotolati, accanto a un quadro elettrico" />
+        <div class="hero-chip">
+          <b>Per. Ind. Maganzani Matteo</b>
+          Iscritto all'Albo dei Periti Industriali di Mantova, n° 1005, dal 2015
+        </div>
+      </div>
+    </div>
+    <div class="stats" aria-label="In sintesi">
+      <div class="stats-in">
+        <div class="stat"><b>10<i>+</i></b><span>anni di esperienza sul campo</span></div>
+        <div class="stat"><b>Dal 2015</b><span>iscritto all'Albo dei Periti Industriali, n° 1005</span></div>
+        <div class="stat"><b>3</b><span>province principali: Mantova, Reggio Emilia, Modena</span></div>
+        <div class="stat"><b>1</b><span>unico referente, dal sopralluogo alle verifiche</span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= AMBITI ================= -->
+<section class="section" id="ambiti" aria-label="Ambito delle progettazioni">
+  <div class="wrap">
+    <div class="sec-head">
+      <p class="eyebrow">Cosa progetto</p>
+      <h2>Cosa posso progettare per te</h2>
+      <p>Sei servizi, un unico referente: dal sopralluogo alle verifiche finali, senza passaggi di mano. <a href="#progetti" data-nav="progetti">Guarda i lavori realizzati</a>.</p>
+    </div>
+    <div class="ambiti-grid">
+      <a class="ambito" href="#servizio-impianti" data-nav="servizi">
+        <span class="num">01</span><h3>Impianti Civili e Industriali</h3>
+        <p>Per abitazioni, uffici e capannoni: quadri, distribuzione e casa intelligente che si comanda da un unico punto.</p>
+        <span class="go">Dettaglio <span aria-hidden="true">&rarr;</span></span>
+      </a>
+      <a class="ambito" href="#servizio-fotovoltaico" data-nav="servizi">
+        <span class="num">02</span><h3>Fotovoltaico</h3>
+        <p>Pannelli e batterie dimensionati sui tuoi consumi, pratiche di allacciamento alla rete incluse.</p>
+        <span class="go">Dettaglio <span aria-hidden="true">&rarr;</span></span>
+      </a>
+      <a class="ambito" href="#servizio-illuminotecnica" data-nav="servizi">
+        <span class="num">03</span><h3>Illuminotecnica</h3>
+        <p>Luce giusta per lavorare e vivere bene, dentro e fuori, senza sprecare energia.</p>
+        <span class="go">Dettaglio <span aria-hidden="true">&rarr;</span></span>
+      </a>
+      <a class="ambito" href="#servizio-incendio" data-nav="servizi">
+        <span class="num">04</span><h3>Rivelazione incendio/antincendio</h3>
+        <p>Rivelatori e allarmi che segnalano subito un principio d'incendio, dove serve davvero.</p>
+        <span class="go">Dettaglio <span aria-hidden="true">&rarr;</span></span>
+      </a>
+      <a class="ambito" href="#servizio-cabine" data-nav="servizi">
+        <span class="num">05</span><h3>Cabine MT/BT</h3>
+        <p>Per aziende e grandi utenze: la cabina che trasforma l'energia in arrivo in quella usabile in impianto.</p>
+        <span class="go">Dettaglio <span aria-hidden="true">&rarr;</span></span>
+      </a>
+      <a class="ambito" href="#servizio-prove" data-nav="servizi">
+        <span class="num">06</span><h3>Prove strumentali</h3>
+        <p>Misure strumentali su terra, salvavita e illuminazione: la sicurezza si dimostra con i numeri.</p>
+        <span class="go">Dettaglio <span aria-hidden="true">&rarr;</span></span>
+      </a>
+    </div>
+  </div>
+</section>
+
+<!-- ================= METODO ================= -->
+<section class="section alt" id="metodo" aria-label="Perché scegliermi e metodo di lavoro">
+  <div class="wrap metodo-grid">
+    <div class="metodo-quote">
+      <p class="eyebrow">Perché scegliermi</p>
+      <h2>Un unico referente, dal sopralluogo alle verifiche.</h2>
+      <blockquote>&ldquo;Un buon progetto nasce dall'ascolto e dalla presenza in cantiere. Non mi limito a firmare le carte: seguo l'impianto in ogni fase, perché sia sicuro, realizzato nei tempi e senza costi inutili.&rdquo;</blockquote>
+    </div>
+    <ol class="steps">
+      <li>
+        <span class="n">01</span>
+        <div><h3>Sopralluogo e ascolto</h3>
+        <p>Vengo a vedere l'edificio o l'impianto esistente e ascolto cosa ti serve davvero, prima di proporre qualsiasi soluzione.</p></div>
+      </li>
+      <li>
+        <span class="n">02</span>
+        <div><h3>Progettazione</h3>
+        <p>Disegni e calcoli completi e realizzabili, con un occhio alle norme, al funzionamento e ai costi.</p></div>
+      </li>
+      <li>
+        <span class="n">03</span>
+        <div><h3>Presenza in cantiere</h3>
+        <p>Sopralluoghi e verifiche con l'impresa durante i lavori, per controllare che l'esecuzione segua il progetto.</p></div>
+      </li>
+      <li>
+        <span class="n">04</span>
+        <div><h3>Verifiche e consegna</h3>
+        <p>Prove strumentali finali, documentate con misure reali: l'impianto è sicuro e conforme, e si vede dai numeri.</p></div>
+      </li>
+    </ol>
+  </div>
+</section>
+
+<!-- ================= CHI SONO ================= -->
+<section class="section" id="chi-sono" aria-label="Chi Sono">
+  <div class="wrap">
+    <div class="sec-head">
+      <p class="eyebrow">Chi Sono</p>
+      <h2>Per. Ind. Maganzani Matteo</h2>
+    </div>
+    <div class="chi-grid">
+      <div class="chi-side">
+        <figure class="chi-ph">
+          <img src="assets/chi-sono-computer.jpg" alt="Matteo Maganzani al computer, mentre verifica la planimetria CAD di una cabina MT/BT in uno studio luminoso" />
+          <figcaption>Per. Ind. Maganzani Matteo — Consulenza &amp; Progettazioni.</figcaption>
+        </figure>
+        <h3>Percorso professionale</h3>
+        <div class="timeline" aria-label="Percorso professionale">
+          <div><b>2013</b><span><strong>Bosimpianti S.r.l., Gonzaga (MN)</strong> — progettazione esecutiva e preventivazione di impianti fotovoltaici.</span></div>
+          <div><b>2014</b><span><strong>BST studio associato Bernardini Sola Tellini, Reggiolo (RE)</strong> — impianti civili, industriali e fotovoltaici, pratiche di allacciamento alla rete e sopralluoghi in cantiere.</span></div>
+          <div><b>2015</b><span>Iscrizione all'Albo dei Periti Industriali di Mantova, <strong>n° 1005</strong>. Da marzo, <strong>project manager del Reparto Elettrico in collaborazione con Tecnostudio snc</strong> di Suzzara (MN).</span></div>
+          <div><b>2024</b><span>Avvio della <strong>libera professione</strong>: progettazione civile e industriale, sopralluoghi e verifiche in cantiere.</span></div>
+        </div>
+      </div>
+      <div class="chi-txt">
+        <p class="role">Perito elettrotecnico &middot; Libero professionista &middot; Albo di Mantova n° 1005</p>
+        <p>Sono <strong>Matteo Maganzani</strong>, perito elettrotecnico diplomato all'Istituto Superiore &ldquo;E. Fermi&rdquo; di Mantova e iscritto all'Albo dei Periti Industriali di Mantova dal <strong>27 gennaio 2015</strong>, con il n° 1005.</p>
+        <p>Ho iniziato nel <strong>2013</strong> progettando <strong>impianti fotovoltaici</strong>, poi ho allargato il campo agli impianti civili e industriali e alle pratiche per collegarli alla rete elettrica. Dal <strong>2015</strong> ho maturato esperienza nella progettazione e nella gestione di commesse elettriche complesse: fotovoltaico e batterie di accumulo, cabine di media tensione, automazione, domotica, illuminazione e rivelazione incendio, seguendo i cantieri in prima persona.</p>
+        <p>Da <strong>ottobre 2024</strong> esercito la <strong>libera professione</strong>: seguo progetti per privati, aziende ed enti pubblici dallo studio di fattibilità alle verifiche finali, come unico referente per il cliente.</p>
+        <p>Il mio modo di lavorare è semplice: <strong>progetti chiari, realizzabili e con i costi sotto controllo</strong>, spiegati in parole comprensibili anche a chi non è del mestiere. L'obiettivo è un impianto sicuro ed efficiente, senza complicazioni inutili.</p>
+        <div class="creds">
+          <div class="cred"><small>Formazione</small><b>Istituto Superiore &ldquo;E. Fermi&rdquo;, Mantova — Perito elettrotecnico</b></div>
+          <div class="cred"><small>Albo professionale</small><b>Periti Industriali di Mantova n° 1005, dal 27/01/2015</b></div>
+          <div class="cred"><small>Sopralluoghi e incontri</small><b>Solo su appuntamento, presso il cliente o online</b></div>
+          <div class="cred"><small>Software di calcolo</small><b>Solergo (fotovoltaico), Ampere ed ePlus (reti), Dialux EVO (luce), Zeus (fulmini) &middot; Norme CEI</b></div>
+        </div>
+      </div>
+    </div>
+    <div class="collab-attive">
+      <h3>Collaborazioni attive</h3>
+      <p>Accanto alla libera professione collaboro con due studi tecnici del territorio. Per i miei clienti il riferimento resto io: sopralluoghi e incontri solo su appuntamento, presso il cliente o online.</p>
+      <div class="creds">
+        <div class="cred"><small>Dal 2015 &middot; Suzzara (MN)</small><b>Tecnostudio snc</b><p>Project manager del Reparto Elettrico: fotovoltaico e batterie di accumulo, cabine di media tensione, automazione, domotica, illuminazione e rivelazione incendio.</p></div>
+        <div class="cred"><small>Dal 2027 &middot; Mantova</small><b>Studio Associato BS MEP</b><p>Collaborazione alla progettazione elettrica e antincendio, a supporto dei progetti dello studio.</p></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= SERVIZI ================= -->
+<section class="section alt" id="servizi" aria-label="Servizi">
+  <div class="wrap">
+    <div class="sec-head">
+      <p class="eyebrow">Servizi</p>
+      <h2>Cosa progetto, nel dettaglio</h2>
+      <p>Per ogni servizio: a cosa serve, cosa comprende e cosa ottieni, in parole semplici.</p>
+    </div>
+    <div class="servizi-list">
+<div class="servizio" id="servizio-impianti">
+      <div class="ph"><img src="assets/servizio-impianti-civili.jpg" alt="Soggiorno moderno a doppia altezza con illuminazione calda integrata, binari luminosi e velette a soffitto" loading="lazy" /></div>
+      <div class="txt">
+        <h2>Impianti Civili e Industriali</h2>
+        <p>Progetto l'impianto elettrico di abitazioni, uffici e capannoni, nuovo o da rifare: quadri, linee e protezioni dimensionati sui carichi reali dell'edificio, in regola con le norme CEI (la principale è la 64-8).</p>
+        <ul>
+          <li><strong>Domotica e automazione:</strong> luci, tapparelle, clima e consumi comandati da un unico punto, anche da telefono (sistema KNX).</li>
+          <li><strong>Calcoli verificabili:</strong> reti dimensionate con software dedicati (Ampere, ePlus), non a occhio.</li>
+          <li><strong>Costi chiari dall'inizio:</strong> computi e capitolati per sapere prima quanto spenderai.</li>
+          <li><strong>Pensato per durare:</strong> soluzioni che si possono ampliare senza rifare tutto.</li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="servizio rev" id="servizio-fotovoltaico">
+      <div class="ph"><img src="assets/servizio-fotovoltaico.jpg" alt="Moduli fotovoltaici su un tetto in coppi, con la pianura padana sullo sfondo" loading="lazy" /></div>
+      <div class="txt">
+        <h2>Fotovoltaico</h2>
+        <p>Progetto impianti fotovoltaici per abitazioni, aziende e attività commerciali, dimensionati sui tuoi consumi reali: l'energia che produci la usi tu, e la bolletta scende.</p>
+        <ul>
+          <li><strong>Studio di fattibilità onesto:</strong> prima i numeri (produzione attesa, costi, rientro), poi la decisione.</li>
+          <li><strong>Pratiche incluse:</strong> gestisco io le domande per collegare l'impianto alla rete (Portale Produttori Enel e Terna).</li>
+          <li><strong>Batterie di accumulo</strong> e gestione intelligente dei consumi, per usare l'energia anche la sera.</li>
+          <li><strong>Monitoraggio:</strong> vedi in ogni momento quanto produce l'impianto e quanto stai risparmiando.</li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="servizio illuminotecnica" id="servizio-illuminotecnica">
+      <div class="ph">
+        <button type="button" data-lb="illuminotecnica" data-title="Calcoli illuminotecnici DIALux evo — vista esterna, pianta, vista interna" aria-label="Apri il trittico dei calcoli illuminotecnici DIALux evo">
+          <img src="assets/illuminotecnica-dialux-trittico.jpg" alt="Trittico dei calcoli illuminotecnici in DIALux evo: vista 3D esterna dell'edificio, pianta con le sale e i corpi illuminanti, vista 3D interna sezionata" loading="lazy" />
+        </button>
+        <p class="ph-credit">Simulazione della luce con DIALux evo: esterno, pianta e interno. Tocca l'immagine per ingrandirla.</p>
+      </div>
+      <div class="txt">
+        <h2>Illuminotecnica</h2>
+        <p>Progetto la luce di uffici, capannoni, spazi esterni e strade: abbastanza luce dove serve, senza abbagliare e senza sprecare energia. In gergo si chiama illuminotecnica.</p>
+        <ul>
+          <li><strong>Simulazione prima dei lavori</strong> con Dialux EVO: vedi in 3D come sarà illuminato l'ambiente.</li>
+          <li><strong>Livelli di luce a norma</strong> per lavorare e muoversi in sicurezza, verificati a fine lavori.</li>
+          <li><strong>Consumi e manutenzione ridotti</strong> con corpi illuminanti scelti bene, non solo economici.</li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="servizio rev" id="servizio-incendio">
+      <div class="ph"><img src="assets/servizio-antincendio-pompa.jpg" alt="Quadro elettrico rosso di alimentazione della pompa antincendio, con centrale Elettrofire e quadro di comando" loading="lazy" /></div>
+      <div class="txt">
+        <h2>Rivelazione incendio/antincendio</h2>
+        <p>Progetto l'impianto che scopre subito un principio d'incendio e dà l'allarme: rivelatori, centrale e segnalazioni, posizionati secondo le norme tecniche vigenti.</p>
+        <ul>
+          <li><strong>Rivelatori nei punti giusti,</strong> in base a come è fatto l'edificio e a cosa contiene.</li>
+          <li><strong>Allarme chiaro e immediato,</strong> integrato con gli altri sistemi di sicurezza presenti.</li>
+          <li><strong>Progetto su misura</strong> per la tua attività: magazzini, uffici, attività commerciali e produttive.</li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="servizio cabina" id="servizio-cabine">
+      <div class="ph">
+        <button type="button" data-lb="cabina" data-title="Cabina MT/BT — interno con celle di media tensione" aria-label="Apri la foto dell'interno della cabina di media tensione">
+          <img src="assets/cabina-mt-celle.jpg" alt="Interno di una cabina di media tensione, con celle MT e sinottici di manovra" loading="lazy" />
+        </button>
+      </div>
+      <div class="txt">
+        <h2>Cabine MT/BT</h2>
+        <p>Quando un'azienda consuma molta energia, questa arriva in <strong>media tensione</strong> e va trasformata in bassa tensione, quella usabile in impianto: lo fa la cabina MT/BT. La progetto e la adeguo secondo le norme (CEI 0-16) e le prescrizioni del distributore.</p>
+        <ul>
+          <li><strong>Trasformatori, quadri e protezioni</strong> dimensionati sui carichi reali dell'azienda.</li>
+          <li><strong>Continuità di servizio:</strong> protezioni coordinate in modo che un guasto fermi solo la parte interessata, non tutto lo stabilimento.</li>
+          <li><strong>Protezione dai fulmini</strong> calcolata con software dedicato (Zeus).</li>
+          <li><strong>Misura e supervisione</strong> dei consumi, per tenere sotto controllo costi ed efficienza.</li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="servizio rev prove" id="servizio-prove">
+      <div class="ph"><img src="assets/prove-strumentali-tavolo.jpg" alt="Tavolo da lavoro visto dall'alto, con laptop, strumento di misura HT, luxmetro, calibri e manuali tecnici" loading="lazy" /></div>
+      <div class="txt">
+        <h2>Prove strumentali</h2>
+        <p>Un impianto sicuro non si dichiara: si misura. Eseguo verifiche strumentali in campo, a fine lavori o periodiche, e le documento con i valori rilevati.</p>
+        <ul>
+          <li><strong>Impianto di terra:</strong> misuro che la dispersione verso terra funzioni davvero.</li>
+          <li><strong>Salvavita (differenziali):</strong> provo che intervengano nei tempi giusti, e che i conduttori di protezione siano integri.</li>
+          <li><strong>Illuminazione:</strong> misuro i livelli di luce ordinaria e di emergenza negli ambienti di lavoro.</li>
+          <li><strong>Verifiche periodiche programmate,</strong> per restare in regola ed evitare fermi impianto imprevisti.</li>
+        </ul>
+      </div>
+    </div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= PROVINCE ================= -->
+<section class="section" id="zone" aria-label="Zone di intervento">
+  <div class="wrap">
+    <div class="sec-head">
+      <p class="eyebrow">Zone di intervento</p>
+      <h2>Dove lavoro</h2>
+      <p>Opero nelle province di <strong>Mantova, Reggio Emilia e Modena</strong>: sopralluoghi, progetti e verifiche in cantiere.</p>
+    </div>
+    <div class="province-grid">
+      <article class="provincia">
+        <span class="sigla">MN</span>
+        <h3>Mantova</h3>
+        <p class="count">La provincia di riferimento: Mantova, Oltrepò mantovano e Viadanese.</p>
+          <p><a href="/progettazione-impianti-elettrici-mantova/">Progettazione impianti elettrici a Mantova: servizi e zone</a></p>
+        <p class="servizi-line">Sopralluogo &middot; Progetto &middot; Verifiche</p>
+      </article>
+      <article class="provincia">
+        <span class="sigla">RE</span>
+        <h3>Reggio Emilia</h3>
+        <p class="count">La Bassa Reggiana e i comuni lungo il Po.</p>
+        <p class="servizi-line">Sopralluogo &middot; Progetto &middot; Verifiche</p>
+      </article>
+      <article class="provincia">
+        <span class="sigla">MO</span>
+        <h3>Modena</h3>
+        <p class="count">Interventi nel Modenese, a partire dalla Bassa.</p>
+        <p class="servizi-line">Sopralluogo &middot; Progetto &middot; Verifiche</p>
+      </article>
+    </div>
+    <p class="province-secondary">Intervengo anche nelle province limitrofe di <b>Verona, Brescia, Parma, Cremona, Rovigo e Ferrara</b>.</p>
+    <p class="province-note">Qui sotto trovi una selezione dei lavori documentata in foto, filtrabile per provincia: è solo una parte dei cantieri civili e industriali seguiti negli anni.</p>
+  </div>
+</section>
+
+<!-- ================= PROGETTI ================= -->
+<section class="section alt" id="progetti" aria-label="Progetti">
+  <div class="wrap">
+    <div class="sec-head">
+      <p class="eyebrow">Progetti</p>
+      <h2>Lavori seguiti, in foto</h2>
+      <p>Quelli che vedi sono <strong>solo una parte dei lavori</strong> seguiti in oltre dieci anni di attività, nelle province di Mantova, Reggio Emilia e Modena, oltre a una selezione di altri lavori. Filtra per provincia e tocca una foto per vederla a tutto schermo.</p>
+    </div>
+    <div class="filters" role="group" aria-label="Filtra i progetti per provincia">
+      <button type="button" data-filter="all" aria-pressed="true">Tutti</button>
+      <button type="button" data-filter="MN" aria-pressed="false">Mantova (MN)</button>
+      <button type="button" data-filter="RE" aria-pressed="false">Reggio Emilia (RE)</button>
+      <button type="button" data-filter="MO" aria-pressed="false">Modena (MO)</button>
+      <button type="button" data-filter="altro" aria-pressed="false">Altri lavori</button>
+    </div>
+    <div id="progettiList">
+<div class="progetto" data-prov="MN" id="progetto-2-comune-di-pegognaga-mn">
+      <h3>Comune di Pegognaga (MN) <span class="tag">MANTOVA · MN</span></h3>
+      <p class="progetto-desc">Progettazione di impianto fotovoltaico da 400 kWp.</p>
+      <div class="gallery cols-2">
+        <button type="button" aria-label="Apri foto 1 di 2: Comune di Pegognaga (MN)"><img src="assets/progetti/p02-1.jpg" alt="Comune di Pegognaga (MN) — foto 1" loading="lazy" /></button>
+        <button type="button" aria-label="Apri foto 2 di 2: Comune di Pegognaga (MN)"><img src="assets/progetti/p02-2.jpg" alt="Comune di Pegognaga (MN) — foto 2" loading="lazy" /></button>
+      </div>
+    </div>
+    <div class="progetto" data-prov="MN" id="progetto-6-comune-di-valdaro-mn">
+      <h3>Comune di Valdaro (MN) <span class="tag">MANTOVA · MN</span></h3>
+      <p class="progetto-desc">Capannone per finiture in metallo: adeguamento cabina MT/BT, ampliamento, antintrusione, fotovoltaico e illuminazione esterna.</p>
+      <div class="gallery">
+        <button type="button" aria-label="Apri foto 1 di 4: Comune di Valdaro (MN)"><img src="assets/progetti/p06-1.jpg" alt="Comune di Valdaro (MN) — foto 1" loading="lazy" /></button>
+        <button type="button" aria-label="Apri foto 2 di 4: Comune di Valdaro (MN)"><img src="assets/progetti/p06-2.jpg" alt="Comune di Valdaro (MN) — foto 2" loading="lazy" /></button>
+        <button type="button" aria-label="Apri foto 3 di 4: Comune di Valdaro (MN)"><img src="assets/progetti/p06-3.jpg" alt="Comune di Valdaro (MN) — foto 3" loading="lazy" /></button>
+        <button type="button" aria-label="Apri foto 4 di 4: Comune di Valdaro (MN)"><img src="assets/progetti/p06-4.jpg" alt="Comune di Valdaro (MN) — foto 4" loading="lazy" /></button>
+      </div>
+    </div>
+    <div class="progetto" data-prov="MN" id="progetto-7-comune-di-borgo-virgilio-mn">
+      <h3>Comune di Borgo Virgilio (MN) <span class="tag">MANTOVA · MN</span></h3>
+      <p class="progetto-desc">Impianto fotovoltaico da 220 kWp con adeguamento della cabina MT/BT.</p>
+      <div class="gallery cols-2">
+        <button type="button" aria-label="Apri foto 1 di 2: Comune di Borgo Virgilio (MN)"><img src="assets/progetti/p07-1.jpg" alt="Comune di Borgo Virgilio (MN) — foto 1" loading="lazy" /></button>
+        <button type="button" aria-label="Apri foto 2 di 2: Comune di Borgo Virgilio (MN)"><img src="assets/progetti/p07-2.jpg" alt="Comune di Borgo Virgilio (MN) — foto 2" loading="lazy" /></button>
+      </div>
+    </div>
+    <div class="progetto" data-prov="MN" id="progetto-8-comune-di-sabbioneta-mn">
+      <h3>Comune di Sabbioneta (MN) <span class="tag">MANTOVA · MN</span></h3>
+      <p class="progetto-desc">Impianti elettrici per il nuovo reparto sfogliatrici.</p>
+      <div class="gallery">
+        <button type="button" aria-label="Apri foto 1 di 4: Comune di Sabbioneta (MN)"><img src="assets/progetti/p08-1.jpg" alt="Comune di Sabbioneta (MN) — foto 1" loading="lazy" /></button>
+        <button type="button" aria-label="Apri foto 2 di 4: Comune di Sabbioneta (MN)"><img src="assets/progetti/p08-2.jpg" alt="Comune di Sabbioneta (MN) — foto 2" loading="lazy" /></button>
+        <button type="button" aria-label="Apri foto 3 di 4: Comune di Sabbioneta (MN)"><img src="assets/progetti/p08-3.jpg" alt="Comune di Sabbioneta (MN) — foto 3" loading="lazy" /></button>
+        <button type="button" aria-label="Apri foto 4 di 4: Comune di Sabbioneta (MN)"><img src="assets/progetti/p08-4.jpg" alt="Comune di Sabbioneta (MN) — foto 4" loading="lazy" /></button>
+      </div>
+    </div>
+    <div class="progetto" data-prov="MN" id="progetto-9-comune-di-viadana-mn">
+      <h3>Comune di Viadana (MN) <span class="tag">MANTOVA · MN</span></h3>
+      <p class="progetto-desc">Ristrutturazione del Teatro Cinema e dei relativi impianti elettrici.</p>
+      <div class="gallery">
+        <button type="button" aria-label="Apri foto 1 di 4: Comune di Viadana (MN)"><img src="assets/progetti/p09-1.jpg" alt="Comune di Viadana (MN) — foto 1" loading="lazy" /></button>
+        <button type="button" aria-label="Apri foto 2 di 4: Comune di Viadana (MN)"><img src="assets/progetti/p09-2.jpg" alt="Comune di Viadana (MN) — foto 2" loading="lazy" /></button>
+        <button type="button" aria-label="Apri foto 3 di 4: Comune di Viadana (MN)"><img src="assets/progetti/p09-3.jpg" alt="Comune di Viadana (MN) — foto 3" loading="lazy" /></button>
+        <button type="button" aria-label="Apri foto 4 di 4: Comune di Viadana (MN)"><img src="assets/progetti/p09-4.jpg" alt="Comune di Viadana (MN) — foto 4" loading="lazy" /></button>
+      </div>
+    </div>
+    <div class="progetto" data-prov="MN" id="progetto-10-comune-di-suzzara-mn">
+      <h3>Comune di Suzzara (MN) <span class="tag">MANTOVA · MN</span></h3>
+      <p class="progetto-desc">Ristrutturazione di capannone esistente con annessi locali di servizio.</p>
+      <div class="gallery">
+        <button type="button" aria-label="Apri foto 1 di 4: Comune di Suzzara (MN)"><img src="assets/progetti/p10-1.jpg" alt="Comune di Suzzara (MN) — foto 1" loading="lazy" /></button>
+        <button type="button" aria-label="Apri foto 2 di 4: Comune di Suzzara (MN)"><img src="assets/progetti/p10-2.jpg" alt="Comune di Suzzara (MN) — foto 2" loading="lazy" /></button>
+        <button type="button" aria-label="Apri foto 3 di 4: Comune di Suzzara (MN)"><img src="assets/progetti/p10-3.jpg" alt="Comune di Suzzara (MN) — foto 3" loading="lazy" /></button>
+        <button type="button" aria-label="Apri foto 4 di 4: Comune di Suzzara (MN)"><img src="assets/progetti/p10-4.jpg" alt="Comune di Suzzara (MN) — foto 4" loading="lazy" /></button>
+      </div>
+    </div>
+    <div class="progetto" data-prov="MN" id="progetto-11-comune-di-mantova-mn">
+      <h3>Comune di Mantova (MN) <span class="tag">MANTOVA · MN</span></h3>
+      <p class="progetto-desc">Ristrutturazione di fabbricato per studio fisioterapico con sala di riabilitazione.</p>
+      <div class="gallery">
+        <button type="button" aria-label="Apri foto 1 di 4: Comune di Mantova (MN)"><img src="assets/progetti/p11-1.jpg" alt="Comune di Mantova (MN) — foto 1" loading="lazy" /></button>
+        <button type="button" aria-label="Apri foto 2 di 4: Comune di Mantova (MN)"><img src="assets/progetti/p11-2.jpg" alt="Comune di Mantova (MN) — foto 2" loading="lazy" /></button>
+        <button type="button" aria-label="Apri foto 3 di 4: Comune di Mantova (MN)"><img src="assets/progetti/p11-3.jpg" alt="Comune di Mantova (MN) — foto 3" loading="lazy" /></button>
+        <button type="button" aria-label="Apri foto 4 di 4: Comune di Mantova (MN)"><img src="assets/progetti/p11-4.jpg" alt="Comune di Mantova (MN) — foto 4" loading="lazy" /></button>
+      </div>
+    </div>
+    <div class="progetto" data-prov="MN" id="progetto-12-comune-di-suzzara-mn">
+      <h3>Comune di Suzzara (MN) <span class="tag">MANTOVA · MN</span></h3>
+      <p class="progetto-desc">Stabilimento per alimenti gluten free con annesso laboratorio.</p>
+      <div class="gallery">
+        <button type="button" aria-label="Apri foto 1 di 4: Comune di Suzzara (MN)"><img src="assets/progetti/p12-1.jpg" alt="Comune di Suzzara (MN) — foto 1" loading="lazy" /></button>
+        <button type="button" aria-label="Apri foto 2 di 4: Comune di Suzzara (MN)"><img src="assets/progetti/p12-2.jpg" alt="Comune di Suzzara (MN) — foto 2" loading="lazy" /></button>
+        <button type="button" aria-label="Apri foto 3 di 4: Comune di Suzzara (MN)"><img src="assets/progetti/p12-3.jpg" alt="Comune di Suzzara (MN) — foto 3" loading="lazy" /></button>
+        <button type="button" aria-label="Apri foto 4 di 4: Comune di Suzzara (MN)"><img src="assets/progetti/p12-4.jpg" alt="Comune di Suzzara (MN) — foto 4" loading="lazy" /></button>
+      </div>
+    </div>
+    <div class="progetto" data-prov="MN" id="progetto-13-comune-di-gonzaga-mn">
+      <h3>Comune di Gonzaga (MN) <span class="tag">MANTOVA · MN</span></h3>
+      <p class="progetto-desc">Realizzazione di nuova sala meeting con impianti tecnologici integrati.</p>
+      <div class="gallery">
+        <button type="button" aria-label="Apri foto 1 di 4: Comune di Gonzaga (MN)"><img src="assets/progetti/p13-1.jpg" alt="Comune di Gonzaga (MN) — foto 1" loading="lazy" /></button>
+        <button type="button" aria-label="Apri foto 2 di 4: Comune di Gonzaga (MN)"><img src="assets/progetti/p13-2.jpg" alt="Comune di Gonzaga (MN) — foto 2" loading="lazy" /></button>
+        <button type="button" aria-label="Apri foto 3 di 4: Comune di Gonzaga (MN)"><img src="assets/progetti/p13-3.jpg" alt="Comune di Gonzaga (MN) — foto 3" loading="lazy" /></button>
+        <button type="button" aria-label="Apri foto 4 di 4: Comune di Gonzaga (MN)"><img src="assets/progetti/p13-4.jpg" alt="Comune di Gonzaga (MN) — foto 4" loading="lazy" /></button>
+      </div>
+    </div>
+    <div class="progetto" data-prov="MN" id="progetto-14-comune-di-san-benedetto-po-mn">
+      <h3>Comune di San Benedetto Po (MN) <span class="tag">MANTOVA · MN</span></h3>
+      <p class="progetto-desc">Nuova palestra scolastica con impianti elettrici e fotovoltaico.</p>
+      <div class="gallery">
+        <button type="button" aria-label="Apri foto 1 di 4: Comune di San Benedetto Po (MN)"><img src="assets/progetti/p14-1.jpg" alt="Comune di San Benedetto Po (MN) — foto 1" loading="lazy" /></button>
+        <button type="button" aria-label="Apri foto 2 di 4: Comune di San Benedetto Po (MN)"><img src="assets/progetti/p14-2.jpg" alt="Comune di San Benedetto Po (MN) — foto 2" loading="lazy" /></button>
+        <button type="button" aria-label="Apri foto 3 di 4: Comune di San Benedetto Po (MN)"><img src="assets/progetti/p14-3.jpg" alt="Comune di San Benedetto Po (MN) — foto 3" loading="lazy" /></button>
+        <button type="button" aria-label="Apri foto 4 di 4: Comune di San Benedetto Po (MN)"><img src="assets/progetti/p14-4.jpg" alt="Comune di San Benedetto Po (MN) — foto 4" loading="lazy" /></button>
+      </div>
+    </div>
+    <div class="progetto" data-prov="MN" id="progetto-15-comune-di-mantova-mn">
+      <h3>Comune di Mantova (MN) <span class="tag">MANTOVA · MN</span></h3>
+      <p class="progetto-desc">Restauro del complesso museale di Palazzo Ducale, piano terra.</p>
+      <div class="gallery">
+        <button type="button" aria-label="Apri foto 1 di 4: Comune di Mantova (MN)"><img src="assets/progetti/p15-1.jpg" alt="Comune di Mantova (MN) — foto 1" loading="lazy" /></button>
+        <button type="button" aria-label="Apri foto 2 di 4: Comune di Mantova (MN)"><img src="assets/progetti/p15-2.jpg" alt="Comune di Mantova (MN) — foto 2" loading="lazy" /></button>
+        <button type="button" aria-label="Apri foto 3 di 4: Comune di Mantova (MN)"><img src="assets/progetti/p15-3.jpg" alt="Comune di Mantova (MN) — foto 3" loading="lazy" /></button>
+        <button type="button" aria-label="Apri foto 4 di 4: Comune di Mantova (MN)"><img src="assets/progetti/p15-4.jpg" alt="Comune di Mantova (MN) — foto 4" loading="lazy" /></button>
+      </div>
+    </div>
+    <div class="progetto" data-prov="MN" id="progetto-16-comune-di-goito-mn">
+      <h3>Comune di Goito (MN) <span class="tag">MANTOVA · MN</span></h3>
+      <p class="progetto-desc">Nuovo magazzino di stagionatura con impianti tecnologici dedicati.</p>
+      <div class="gallery">
+        <button type="button" aria-label="Apri foto 1 di 4: Comune di Goito (MN)"><img src="assets/progetti/p16-1.jpg" alt="Comune di Goito (MN) — foto 1" loading="lazy" /></button>
+        <button type="button" aria-label="Apri foto 2 di 4: Comune di Goito (MN)"><img src="assets/progetti/p16-2.jpg" alt="Comune di Goito (MN) — foto 2" loading="lazy" /></button>
+        <button type="button" aria-label="Apri foto 3 di 4: Comune di Goito (MN)"><img src="assets/progetti/p16-3.jpg" alt="Comune di Goito (MN) — foto 3" loading="lazy" /></button>
+        <button type="button" aria-label="Apri foto 4 di 4: Comune di Goito (MN)"><img src="assets/progetti/p16-4.jpg" alt="Comune di Goito (MN) — foto 4" loading="lazy" /></button>
+      </div>
+    </div>
+<div class="progetto" data-prov="RE" id="progetto-1-comune-di-reggiolo-re">
+      <h3>Comune di Reggiolo (RE) <span class="tag">REGGIO EMILIA · RE</span></h3>
+      <p class="progetto-desc">Impianto elettrico civile con domotica, sicurezza e fotovoltaico.</p>
+      <div class="gallery">
+        <button type="button" aria-label="Apri foto 1 di 4: Comune di Reggiolo (RE)"><img src="assets/progetti/p01-1.jpg" alt="Comune di Reggiolo (RE) — foto 1" loading="lazy" /></button>
+        <button type="button" aria-label="Apri foto 2 di 4: Comune di Reggiolo (RE)"><img src="assets/progetti/p01-2.jpg" alt="Comune di Reggiolo (RE) — foto 2" loading="lazy" /></button>
+        <button type="button" aria-label="Apri foto 3 di 4: Comune di Reggiolo (RE)"><img src="assets/progetti/p01-3.jpg" alt="Comune di Reggiolo (RE) — foto 3" loading="lazy" /></button>
+        <button type="button" aria-label="Apri foto 4 di 4: Comune di Reggiolo (RE)"><img src="assets/progetti/p01-4.jpg" alt="Comune di Reggiolo (RE) — foto 4" loading="lazy" /></button>
+      </div>
+    </div>
+    <div class="progetto" data-prov="RE" id="progetto-5-comune-di-luzzara-re">
+      <h3>Comune di Luzzara (RE) <span class="tag">REGGIO EMILIA · RE</span></h3>
+      <p class="progetto-desc">Luogo di pubblico spettacolo: sistema EVAC e illuminazione di emergenza centralizzata.</p>
+      <div class="gallery">
+        <button type="button" aria-label="Apri foto 1 di 4: Comune di Luzzara (RE)"><img src="assets/progetti/p05-1.jpg" alt="Comune di Luzzara (RE) — foto 1" loading="lazy" /></button>
+        <button type="button" aria-label="Apri foto 2 di 4: Comune di Luzzara (RE)"><img src="assets/progetti/p05-2.jpg" alt="Comune di Luzzara (RE) — foto 2" loading="lazy" /></button>
+        <button type="button" aria-label="Apri foto 3 di 4: Comune di Luzzara (RE)"><img src="assets/progetti/p05-3.jpg" alt="Comune di Luzzara (RE) — foto 3" loading="lazy" /></button>
+        <button type="button" aria-label="Apri foto 4 di 4: Comune di Luzzara (RE)"><img src="assets/progetti/p05-4.jpg" alt="Comune di Luzzara (RE) — foto 4" loading="lazy" /></button>
+      </div>
+    </div>
+    <div class="progetto" data-prov="MO" id="progetto-4-relamping-illuminazione-pubblica-comune-di-ravarino-mo">
+      <h3>Illuminazione pubblica a LED (relamping), Comune di Ravarino (MO) <span class="tag">MODENA · MO</span></h3>
+      <p class="progetto-desc">Sostituzione dei corpi illuminanti esistenti con apparecchi a LED.</p>
+      <div class="gallery cols-3">
+        <button type="button" aria-label="Apri foto 1 di 3: Illuminazione pubblica a LED (relamping), Comune di Ravarino (MO)"><img src="assets/progetti/p04-1.jpg" alt="Illuminazione pubblica a LED (relamping), Comune di Ravarino (MO) — foto 1" loading="lazy" /></button>
+        <button type="button" aria-label="Apri foto 2 di 3: Illuminazione pubblica a LED (relamping), Comune di Ravarino (MO)"><img src="assets/progetti/p04-2.jpg" alt="Illuminazione pubblica a LED (relamping), Comune di Ravarino (MO) — foto 2" loading="lazy" /></button>
+        <button type="button" aria-label="Apri foto 3 di 3: Illuminazione pubblica a LED (relamping), Comune di Ravarino (MO)"><img src="assets/progetti/p04-3.jpg" alt="Illuminazione pubblica a LED (relamping), Comune di Ravarino (MO) — foto 3" loading="lazy" /></button>
+      </div>
+    </div>
+    <div class="progetto" data-prov="altro" id="progetto-3-illuminotecnica-indoor">
+      <h3>Illuminotecnica Indoor <span class="tag">ILLUMINOTECNICA</span></h3>
+      <p class="progetto-desc">Progettazione illuminotecnica per ambienti interni.</p>
+      <div class="gallery cols-3">
+        <button type="button" aria-label="Apri foto 1 di 3: Illuminotecnica Indoor"><img src="assets/progetti/p03-1.jpg" alt="Illuminotecnica Indoor — foto 1" loading="lazy" /></button>
+        <button type="button" aria-label="Apri foto 2 di 3: Illuminotecnica Indoor"><img src="assets/progetti/p03-2.jpg" alt="Illuminotecnica Indoor — foto 2" loading="lazy" /></button>
+        <button type="button" aria-label="Apri foto 3 di 3: Illuminotecnica Indoor"><img src="assets/progetti/p03-3.jpg" alt="Illuminotecnica Indoor — foto 3" loading="lazy" /></button>
+      </div>
+    </div>
+        </div>
+  </div>
+</section>
+
+<!-- ================= CONTATTI ================= -->
+<section class="section contatti" id="contatti" aria-label="Contatti">
+  <div class="wrap">
+    <p class="eyebrow">Contatti</p>
+    <h2>Hai un progetto da sviluppare? Parliamone.</h2>
+    <p class="sub"><strong>Progettazione &middot; Consulenza &middot; Verifiche in cantiere</strong><br />
+    Raccontami in breve il progetto o l'esigenza: ti rispondo personalmente con i prossimi passi.</p>
+    <p class="includi">Per una risposta più rapida, indica nella mail: <strong>tipo di intervento</strong> (nuovo impianto, fotovoltaico, adeguamento&hellip;), <strong>comune</strong> dove si trova l'edificio e <strong>tempi</strong> che hai in mente.</p>
+    <div class="mail-row">
+      <a class="mail-big" href="mailto:matteo.maganzani@libero.it">matteo.maganzani@libero.it</a>
+      <a class="btn btn-amber" href="mailto:matteo.maganzani@libero.it?subject=Richiesta%20di%20contatto%20%E2%80%94%20Per.%20Ind.%20Maganzani%20Matteo">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2.5" y="5" width="19" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg>
+        Scrivimi
+      </a>
+      <a class="btn btn-wa" href="https://wa.me/393450698914" target="_blank" rel="noopener">
+        <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm5.2 14.2c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .2-3.4-.7-2.9-1.2-4.7-4.1-4.9-4.3-.1-.2-1.1-1.5-1.1-2.9s.7-2 1-2.3c.2-.3.5-.3.7-.3h.5c.2 0 .4 0 .6.5l.9 2.1c.1.2.1.4 0 .6l-.4.6-.4.5c-.1.1-.3.3-.1.6.2.3.8 1.4 1.8 2.2 1.2 1.1 2.3 1.5 2.6 1.6.3.1.5.1.7-.1l1-1.2c.2-.3.4-.2.7-.1l2.1 1c.3.2.5.3.6.4 0 .1 0 .7-.2 1.3Z"/></svg>
+        WhatsApp 345 0698914
+      </a>
+      <a class="btn btn-linkedin" href="https://www.linkedin.com/in/matteo-maganzani-3347652b4/" target="_blank" rel="noopener">LinkedIn</a>
+      <a class="btn btn-instagram" href="https://www.instagram.com/per.ind.maganzani.matteo/" target="_blank" rel="noopener">Instagram</a>
+    </div>
+    <div class="dati">
+      <div><small>Professionista</small><b>Per. Ind. Maganzani Matteo<br />Consulenza &amp; Progettazioni</b></div>
+      <div><small>Albo &middot; P.IVA</small><b>Ordine dei Periti Industriali di Mantova N° 1005<br />P.IVA 02746430202</b></div>
+      <div><small>Zone di intervento</small><b>Province di Mantova (MN),<br />Reggio Emilia (RE) e Modena (MO)</b><span class="zone-secondarie">Anche Verona, Brescia, Parma, Cremona, Rovigo e Ferrara</span></div>
+      <div><small>Sopralluoghi e incontri</small><b>Solo su appuntamento,<br />presso il cliente o online</b></div>
+    </div>
+  </div>
+</section>
+
+<section id="zone-servite" style="padding:56px 20px;background:#f4f7fb"><div style="max-width:1180px;margin:auto"><h2>Zone servite: Suzzara, Motteggiana, Reggiolo e paesi vicini</h2><p>Progettazione impianti elettrici nei principali paesi entro circa 50 km da Suzzara, Motteggiana e Reggiolo. <a href="/zone-servite/">Scopri tutte le zone servite</a>.</p><ul style="columns:3;column-gap:40px;list-style:none;padding:0"><li style="margin:6px 0"><a href="/progettazione-impianti-elettrici-suzzara/">Suzzara</a></li><li style="margin:6px 0"><a href="/progettazione-impianti-elettrici-motteggiana/">Motteggiana</a></li><li style="margin:6px 0"><a href="/progettazione-impianti-elettrici-reggiolo/">Reggiolo</a></li><li style="margin:6px 0"><a href="/progettazione-impianti-elettrici-gonzaga/">Gonzaga</a></li><li style="margin:6px 0"><a href="/progettazione-impianti-elettrici-pegognaga/">Pegognaga</a></li><li style="margin:6px 0"><a href="/progettazione-impianti-elettrici-san-benedetto-po/">San Benedetto Po</a></li><li style="margin:6px 0"><a href="/progettazione-impianti-elettrici-moglia/">Moglia</a></li><li style="margin:6px 0"><a href="/progettazione-impianti-elettrici-quistello/">Quistello</a></li><li style="margin:6px 0"><a href="/progettazione-impianti-elettrici-borgo-mantovano/">Borgo Mantovano</a></li><li style="margin:6px 0"><a href="/progettazione-impianti-elettrici-ostiglia/">Ostiglia</a></li><li style="margin:6px 0"><a href="/progettazione-impianti-elettrici-viadana/">Viadana</a></li><li style="margin:6px 0"><a href="/progettazione-impianti-elettrici-guastalla/">Guastalla</a></li><li style="margin:6px 0"><a href="/progettazione-impianti-elettrici-luzzara/">Luzzara</a></li><li style="margin:6px 0"><a href="/progettazione-impianti-elettrici-novellara/">Novellara</a></li><li style="margin:6px 0"><a href="/progettazione-impianti-elettrici-correggio/">Correggio</a></li><li style="margin:6px 0"><a href="/progettazione-impianti-elettrici-carpi/">Carpi</a></li><li style="margin:6px 0"><a href="/progettazione-impianti-elettrici-mirandola/">Mirandola</a></li></ul></div></section><footer>
+  <div class="wrap foot">
+    <div class="foot-brand">
+      <img src="assets/logo.jpg" alt="" />
+      <div>
+        <b>Per. Ind. Maganzani Matteo</b><br />
+        Consulenza &amp; Progettazioni &middot; Albo dei Periti Industriali di Mantova n° 1005 &middot; P.IVA 02746430202<br />
+        Solo su appuntamento, presso il cliente o online.
+      </div>
+    </div>
+    <nav aria-label="Collegamenti nel piè di pagina">
+      <a href="#home" data-nav="home">Home</a>
+      <a href="#chi-sono" data-nav="chi-sono">Chi Sono</a>
+      <a href="#servizi" data-nav="servizi">Servizi</a>
+      <a href="#progetti" data-nav="progetti">Progetti</a>
+      <a href="#contatti" data-nav="contatti">Contatti</a>
+      <a href="mailto:matteo.maganzani@libero.it">matteo.maganzani@libero.it</a>
+      <a href="https://www.linkedin.com/in/matteo-maganzani-3347652b4/" target="_blank" rel="noopener">LinkedIn</a>
+      <a href="https://www.instagram.com/per.ind.maganzani.matteo/" target="_blank" rel="noopener">Instagram</a>
+      <a href="/privacy-policy/">Privacy Policy</a>
+      <a href="/cookie-policy/">Cookie Policy</a>
+    </nav>
+    <div>&copy; 2026 Per. Ind. Maganzani Matteo</div>
+  </div>
+<p>Ricevo esclusivamente su appuntamento: sopralluoghi e incontri si svolgono presso il cliente o online.</p></footer>
+
+<div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="Foto del progetto">
+  <button class="lb-close" id="lbClose" aria-label="Chiudi">&times;</button>
+  <button class="lb-btn lb-prev" id="lbPrev" aria-label="Foto precedente">&#8249;</button>
+  <img id="lbImg" alt="" />
+  <button class="lb-btn lb-next" id="lbNext" aria-label="Foto successiva">&#8250;</button>
+  <div class="lb-cap"><span id="lbTitle"></span><span class="count" id="lbCount"></span></div>
+</div>
+
+<script>
+(function(){
+  "use strict";
+  var reduceMotion = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+
+  /* Navigazione interna: scorrimento gestito in pagina, senza dipendere dall'hash */
+  var nav = document.getElementById("mainNav");
+  var burger = document.getElementById("burger");
+  function closeMenu(){
+    nav.classList.remove("open");
+    burger.setAttribute("aria-expanded","false");
+    burger.setAttribute("aria-label","Apri il menu");
+  }
+  burger.addEventListener("click", function(){
+    var open = nav.classList.toggle("open");
+    burger.setAttribute("aria-expanded", open ? "true" : "false");
+    burger.setAttribute("aria-label", open ? "Chiudi il menu" : "Apri il menu");
+  });
+  function goTo(id){
+    var el = document.getElementById(id);
+    if (!el) return false;
+    el.scrollIntoView({ behavior: reduceMotion ? "auto" : "smooth", block: "start" });
+    try { history.replaceState(null, "", "#" + id); } catch (e) {}
+    return true;
+  }
+  document.querySelectorAll('a[href^="#"]').forEach(function(a){
+    a.addEventListener("click", function(e){
+      var id = a.getAttribute("href").slice(1);
+      if (id && goTo(id)) { e.preventDefault(); closeMenu(); }
+    });
+  });
+  if (location.hash && location.hash.length > 1) {
+    var startId = location.hash.slice(1);
+    setTimeout(function(){ goTo(startId); }, 60);
+  }
+
+  /* Evidenzia la sezione corrente nel menu */
+  var spyIds = ["home","chi-sono","servizi","progetti","contatti"];
+  var spyLinks = {};
+  nav.querySelectorAll("a[data-nav]").forEach(function(a){ spyLinks[a.getAttribute("data-nav")] = a; });
+  if ("IntersectionObserver" in window) {
+    var spy = new IntersectionObserver(function(entries){
+      entries.forEach(function(en){
+        if (en.isIntersecting) {
+          spyIds.forEach(function(id){
+            if (spyLinks[id]) spyLinks[id].classList.toggle("active", id === en.target.id);
+          });
+        }
+      });
+    }, { rootMargin: "-30% 0px -60% 0px" });
+    spyIds.forEach(function(id){
+      var el = document.getElementById(id);
+      if (el) spy.observe(el);
+    });
+  }
+
+  /* Filtro progetti per provincia */
+  var progetti = Array.prototype.slice.call(document.querySelectorAll(".progetto"));
+  function applyFilter(f){
+    progetti.forEach(function(p){
+      p.hidden = !(f === "all" || p.getAttribute("data-prov") === f);
+    });
+  }
+  document.querySelectorAll(".filters button").forEach(function(b){
+    b.addEventListener("click", function(){
+      document.querySelectorAll(".filters button").forEach(function(x){
+        x.setAttribute("aria-pressed", x === b ? "true" : "false");
+      });
+      applyFilter(b.getAttribute("data-filter"));
+    });
+  });
+  applyFilter("all");
+
+  /* Galleria progetti */
+  var lb = document.getElementById("lightbox");
+  var lbImg = document.getElementById("lbImg");
+  var lbTitle = document.getElementById("lbTitle");
+  var lbCount = document.getElementById("lbCount");
+  var photos = [], pos = 0, lastFocus = null;
+  function render(){
+    var ph = photos[pos];
+    lbImg.src = ph.src;
+    lbImg.alt = ph.title;
+    lbTitle.textContent = ph.title;
+    lbCount.textContent = photos.length > 1 ? (pos+1) + " / " + photos.length : "";
+    document.getElementById("lbPrev").style.display = photos.length > 1 ? "" : "none";
+    document.getElementById("lbNext").style.display = photos.length > 1 ? "" : "none";
+  }
+  function openLb(list, i, btn){
+    photos = list; pos = i; lastFocus = btn;
+    render();
+    lb.classList.add("open");
+    document.getElementById("lbClose").focus();
+  }
+  function closeLb(){
+    lb.classList.remove("open");
+    lbImg.removeAttribute("src");
+    if (lastFocus) lastFocus.focus();
+  }
+  function step(d){ pos = (pos + d + photos.length) % photos.length; render(); }
+  progetti.forEach(function(group){
+    var h3 = group.querySelector("h3");
+    var title = h3.childNodes[0].textContent.trim();
+    var btns = Array.prototype.slice.call(group.querySelectorAll(".gallery button"));
+    var list = btns.map(function(b){ return {src:b.querySelector("img").getAttribute("src"), title:title}; });
+    btns.forEach(function(b,i){ b.addEventListener("click", function(){ openLb(list, i, b); }); });
+  });
+  var lbBtns = Array.prototype.slice.call(document.querySelectorAll("[data-lb]"));
+  lbBtns.forEach(function(b){
+    b.addEventListener("click", function(){
+      var group = lbBtns.filter(function(x){ return x.getAttribute("data-lb") === b.getAttribute("data-lb"); });
+      var list = group.map(function(x){ return {src:x.querySelector("img").getAttribute("src"), title:x.getAttribute("data-title")}; });
+      openLb(list, group.indexOf(b), b);
+    });
+  });
+  document.getElementById("lbClose").addEventListener("click", closeLb);
+  document.getElementById("lbPrev").addEventListener("click", function(){ step(-1); });
+  document.getElementById("lbNext").addEventListener("click", function(){ step(1); });
+  lb.addEventListener("click", function(e){ if (e.target === lb) closeLb(); });
+  document.addEventListener("keydown", function(e){
+    if (!lb.classList.contains("open")) return;
+    if (e.key === "Escape") closeLb();
+    if (e.key === "ArrowLeft") step(-1);
+    if (e.key === "ArrowRight") step(1);
+  });
+  var touchX = null;
+  lb.addEventListener("touchstart", function(e){ touchX = e.touches[0].clientX; }, {passive:true});
+  lb.addEventListener("touchend", function(e){
+    if (touchX === null) return;
+    var dx = e.changedTouches[0].clientX - touchX;
+    if (Math.abs(dx) > 45) step(dx < 0 ? 1 : -1);
+    touchX = null;
+  }, {passive:true});
+})();
+</script>
+<a class="wa-float" href="https://wa.me/393450698914" target="_blank" rel="noopener" aria-label="Scrivimi su WhatsApp"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm5.2 14.2c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .2-3.4-.7-2.9-1.2-4.7-4.1-4.9-4.3-.1-.2-1.1-1.5-1.1-2.9s.7-2 1-2.3c.2-.3.5-.3.7-.3h.5c.2 0 .4 0 .6.5l.9 2.1c.1.2.1.4 0 .6l-.4.6-.4.5c-.1.1-.3.3-.1.6.2.3.8 1.4 1.8 2.2 1.2 1.1 2.3 1.5 2.6 1.6.3.1.5.1.7-.1l1-1.2c.2-.3.4-.2.7-.1l2.1 1c.3.2.5.3.6.4 0 .1 0 .7-.2 1.3Z"/></svg></a>
+</body>
+</html>
