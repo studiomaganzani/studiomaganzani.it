@@ -208,14 +208,14 @@
     display:grid; grid-template-columns:.92fr 1.08fr; gap:clamp(28px,4.5vw,60px);
     padding:clamp(34px,5vw,54px) 0; border-bottom:1px solid var(--line); align-items:center;
   }
-  .servizio .ph img{ width:100%; aspect-ratio:4/3; object-fit:cover; border-radius:var(--radius); filter:saturate(.94) contrast(1.02); }
+  .servizio .ph img{ width:100%; aspect-ratio:16/11; object-fit:cover; border-radius:var(--radius); filter:saturate(.94) contrast(1.02); }
   .servizio.rev .ph{ order:2; }
   .servizio .ph button{
     border:0; padding:0; margin:0; background:none; cursor:zoom-in; display:block; width:100%; min-height:0;
   }
-  .servizio.prove .ph img{ aspect-ratio:4/4.4; }
-  .servizio.illuminotecnica .ph img{ aspect-ratio:1/1; }
-  .servizio.cabina .ph img{ aspect-ratio:4/3; object-position:center; }
+  .servizio.prove .ph img{ aspect-ratio:16/11; }
+  .servizio.illuminotecnica .ph img{ aspect-ratio:16/11; }
+  .servizio.cabina .ph img{ aspect-ratio:16/11; object-position:center; }
   .ph-credit{ font-size:11.5px; color:var(--muted); margin:8px 2px 0; }
   .ph-credit a{ color:inherit; }
   .servizio.prove .ph img{ object-position:center 52%; }
@@ -615,11 +615,12 @@
       <div class="ph"><img src="assets/servizio-impianti-civili.jpg" alt="Soggiorno moderno a doppia altezza con illuminazione calda integrata, binari luminosi e velette a soffitto" loading="lazy" /></div>
       <div class="txt">
         <h2>Impianti civili e industriali</h2>
-        <p>Progettazione di impianti elettrici in bassa tensione per abitazioni, attività commerciali, aziende agricole e realtà produttive.</p>
+        <p>Progettazione di impianti elettrici in bassa tensione per abitazioni, attività commerciali, aziende agricole e realtà produttive, inclusi domotica e automazione per illuminazione, climatizzazione, tapparelle e controllo dei consumi.</p>
         <ul>
-          <li>Schemi elettrici, quadri, linee e protezioni dimensionati sui carichi previsti.</li>
-          <li>Calcoli di dimensionamento e verifica secondo le norme applicabili.</li>
-          <li>Elaborati tecnici per l'impresa installatrice e predisposizioni per futuri ampliamenti.</li>
+          <li>Planimetrie, schemi unifilari, quadri, linee e protezioni dimensionati sui carichi previsti.</li>
+          <li>Calcoli di portata, caduta di tensione, cortocircuito e coordinamento delle protezioni.</li>
+          <li>Impianto di terra e predisposizioni per futuri ampliamenti.</li>
+          <li>Elaborati tecnici per l'impresa installatrice.</li>
         </ul>
       </div>
     </div>
@@ -628,10 +629,11 @@
       <div class="ph"><img src="assets/servizio-fotovoltaico.jpg" alt="Moduli fotovoltaici su un tetto in coppi, con la pianura padana sullo sfondo" loading="lazy" /></div>
       <div class="txt">
         <h2>Fotovoltaico e accumulo</h2>
-        <p>Dimensionamento dell'impianto sulla base dei consumi e dei profili di carico, con scelta di inverter e batterie in funzione dell'uso effettivo dell'energia.</p>
+        <p>Dimensionamento dell'impianto sulla base dei consumi e dei profili di carico, con scelta di moduli, inverter e batterie in funzione dell'uso effettivo dell'energia.</p>
         <ul>
-          <li>Analisi dei consumi e stima della produzione attesa.</li>
-          <li>Integrazione con l'impianto elettrico esistente.</li>
+          <li>Analisi dei consumi, esposizione, ombreggiamenti e produzione attesa.</li>
+          <li>Layout dei moduli, stringhe, protezioni, scaricatori e integrazione con l'impianto esistente.</li>
+          <li>Monitoraggio della produzione e gestione dei carichi e dell'accumulo.</li>
           <li>Gestione delle pratiche di connessione alla rete.</li>
         </ul>
       </div>
@@ -646,10 +648,11 @@
       </div>
       <div class="txt">
         <h2>Illuminotecnica</h2>
-        <p>Progettazione di impianti di illuminazione ordinaria e di emergenza per ambienti interni, aree esterne e luoghi di lavoro.</p>
+        <p>Progettazione di impianti di illuminazione ordinaria e di emergenza per ambienti interni, aree esterne e luoghi di lavoro, secondo UNI EN 12464 e UNI EN 1838.</p>
         <ul>
           <li>Calcoli illuminotecnici e simulazioni con DIALux EVO.</li>
-          <li>Scelta e posizionamento degli apparecchi in funzione dell'attività svolta.</li>
+          <li>Scelta e posizionamento degli apparecchi in funzione di attività, uniformità e abbagliamento.</li>
+          <li>Comandi, regolazione e integrazione con l'impianto elettrico.</li>
           <li>Verifica dei livelli di illuminamento richiesti.</li>
         </ul>
       </div>
@@ -659,11 +662,12 @@
       <div class="ph"><img src="assets/servizio-antincendio-pompa.jpg" alt="Quadro elettrico rosso di alimentazione della pompa antincendio, con centrale Elettrofire e quadro di comando" loading="lazy" /></div>
       <div class="txt">
         <h2>Rivelazione incendio</h2>
-        <p>Progettazione di impianti di rivelazione e segnalazione incendio secondo UNI 9795.</p>
+        <p>Progettazione di impianti di rivelazione e segnalazione incendio secondo UNI 9795, per attività commerciali, magazzini, uffici e realtà produttive.</p>
         <ul>
           <li>Scelta e posizionamento dei dispositivi in funzione di ambienti, rischi e organizzazione dell'emergenza.</li>
-          <li>Centrale, segnalazioni e interfacce con gli altri sistemi presenti.</li>
-          <li>Elaborati tecnici per installazione e manutenzione.</li>
+          <li>Centrale, zone di rivelazione, segnalazioni e interfacce con gli altri sistemi presenti.</li>
+          <li>Planimetrie ed elaborati tecnici per installazione e manutenzione.</li>
+          <li>Verifiche funzionali e documentazione di fine lavori.</li>
         </ul>
       </div>
     </div>
@@ -679,8 +683,9 @@
         <p>Progettazione e adeguamento di cabine di trasformazione MT/BT secondo CEI 0-16 e prescrizioni del distributore.</p>
         <ul>
           <li>Dimensionamento su misura, valutando spazi disponibili, futuri ampliamenti e costi di realizzazione.</li>
-          <li>Protezioni, impianto di terra e interfaccia con la rete del distributore.</li>
-          <li>Verifiche in campo fino alla messa in servizio.</li>
+          <li>Layout di celle, trasformatore, quadri, protezioni e impianto di terra.</li>
+          <li>Coordinamento delle protezioni e interfaccia con la rete del distributore.</li>
+          <li>Pratiche di connessione e verifiche in campo fino alla messa in servizio.</li>
         </ul>
       </div>
     </div>
@@ -694,7 +699,7 @@
           <li>Impianto di terra e continuità dei conduttori di protezione.</li>
           <li>Intervento dei dispositivi differenziali.</li>
           <li>Livelli di illuminamento ordinario e di emergenza.</li>
-          <li>Rapporto di prova con valori confrontati con i limiti normativi.</li>
+          <li>Rapporto di prova con valori, limiti normativi e criticità riscontrate.</li>
         </ul>
       </div>
     </div>
